@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+## [4.0.1] - 2026-11-30
 ### Added
 - pipeline `shopgate.shopify-user.getShopUrl.v1` returning the configured shop domain and alias based web shop URL
 
@@ -210,7 +211,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Fixed
 - user not logged in after registration in web checkout
 
-[Unreleased]: https://github.com/shopgate/ext-shopify-user/compare/v4.0.0...HEAD
+[Unreleased]: https://github.com/shopgate/ext-shopify-user/compare/v4.0.1...HEAD
+[4.0.1]: https://github.com/shopgate/ext-shopify-user/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/shopgate/ext-shopify-user/compare/v3.2.0...v4.0.0
 [3.2.0]: https://github.com/shopgate/ext-shopify-user/compare/v3.1.3...v3.2.0
 [3.1.3]: https://github.com/shopgate/ext-shopify-user/compare/v3.1.2...v3.1.3
